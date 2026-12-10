@@ -8,13 +8,16 @@ I am a Principal Solutions Consultant at Pegasystems, based in Madrid. My day jo
 
 ## Published so far
 
-- [strix-halo-lab](https://github.com/JesusGonzalezAI/strix-halo-lab): benchmarks and field notes from the lab, with 55 models, 503 runs and the full command line of every run as CSV.
+- [strix-halo-lab](https://github.com/JesusGonzalezAI/strix-halo-lab): benchmarks and field notes from the lab, with 56 models and the full command line of every run as CSV.
+- [home-chess](https://github.com/JesusGonzalezAI/home-chess): a chess board for the phone, next to a real board. Stockfish grades every move in the browser and a local model only comments. [Play it](https://jesusgonzalez.ai/home-chess/).
+- [agent-ops](https://github.com/JesusGonzalezAI/agent-ops): guardrails for coding agents at home. A guard that blocks dangerous commands, a runner for long jobs and a delegate for bulk reading.
 - [cifras](https://github.com/JesusGonzalezAI/cifras): a small Python library that checks that every number in an LLM answer comes from the data or a simple calculation, without calling a model.
+- [quickshell-cockpit](https://github.com/JesusGonzalezAI/quickshell-cockpit): a control panel for a Linux laptop in Quickshell/QML, with battery, network, memory, GPU and local AI tabs.
 - [VNM-Control](https://github.com/JesusGonzalezAI/VNM-Control): a PyQt6 overlay to tune force feedback live on VNM sim racing bases.
 
 More will follow as each piece is ready to share.
 
 ## Contact
 
-- Web: [jesusgonzalezai.github.io](https://jesusgonzalezai.github.io)
+- Web: [jesusgonzalez.ai](https://jesusgonzalez.ai)
 - LinkedIn: [Jesús González Asenjo](https://www.linkedin.com/in/jes%C3%BAs-gonz%C3%A1lez-asenjo/)
